@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eventos y Galería</title>
+  <link rel="stylesheet" href="eventos.css">
+</head>
+<body>
+
+  <!-- Header -->
+    <header>
+        <div class="logo">Del Norte pa'l Mundo</div>
+        <nav>
+            <ul>
+                <li><a href="#manager">Manager</a></li>
+                <li><a href="/representados.html">Representados</a></li>
+                <li><a href="/eventos.html">Eventos</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#footer">Contacto</a></li>
+                <li><a href="/servicios.html">Servicios</a></li>
+            </ul>
+        </nav>
+    </header>
+
+  <!-- =========================
+     EVENTOS
+========================= -->
+<section class="eventos" id="eventos">
+  <h2>Próximos Eventos</h2>
+  <div class="eventos-grid">
+    
+    <!-- Evento 1 -->
+    <div class="evento-card">
+      <img src="https://images.unsplash.com/photo-1489515217757-5fd1be406fef" alt="Concierto Medellín">
+      <h3>Concierto en Medellín</h3>
+      <p>Un show inolvidable con invitados sorpresa en el Estadio Atanasio Girardot.</p>
+      <button class="btn-detalles" data-modal="modal1">Ver Detalles</button>
+    </div>
+
+    <!-- Evento 2 -->
+    <div class="evento-card">
+      <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836" alt="Festival Bogotá">
+      <h3>Festival en Bogotá</h3>
+      <p>Una jornada cultural con música, gastronomía y arte en el Parque Simón Bolívar.</p>
+      <button class="btn-detalles" data-modal="modal2">Ver Detalles</button>
+    </div>
+
+    <!-- Evento 3 -->
+    <div class="evento-card">
+      <img src="https://images.unsplash.com/photo-1497032628192-86f99bcd76bc" alt="Tour México">
+      <h3>Tour en México</h3>
+      <p>Mariana Gómez llega a Ciudad de México para presentar su último álbum.</p>
+      <button class="btn-detalles" data-modal="modal3">Ver Detalles</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- =========================
+     MODALES EVENTOS
+========================= -->
+
+<!-- Modal Evento 1 -->
+<div id="modal1" class="modal">
+  <div class="modal-content">
+    <span class="close" data-modal="modal1">&times;</span>
+    <h2>Concierto en Medellín</h2>
+    <p><strong>Fecha:</strong> 15 de Noviembre, 2025</p>
+    <p><strong>Lugar:</strong> Estadio Atanasio Girardot</p>
+    <p><strong>Descripción:</strong> Un espectáculo a gran escala con pantallas LED, fuegos artificiales y la participación especial de artistas internacionales. Mariana Gómez interpretará todos sus éxitos y canciones de su más reciente álbum. Habrá zonas VIP, merchandising oficial y experiencias exclusivas para los fanáticos.</p>
+    
+    <!-- Galería -->
+    <div class="modal-gallery">
+      <img src="https://images.unsplash.com/photo-1518972559570-0b07f5c2d6d4" alt="Escenario Medellín">
+      <img src="https://images.unsplash.com/photo-1489515217757-5fd1be406fef" alt="Concierto luces">
+      <img src="https://images.unsplash.com/photo-1507874457470-272b3c8d8ee2" alt="Público Medellín">
+    </div>
+
+    <p><strong>Entradas:</strong> Disponibles en <a href="https://tuboleta.com" target="_blank">TuBoleta.com</a></p>
+  </div>
+</div>
+
+<!-- Modal Evento 2 -->
+<div id="modal2" class="modal">
+  <div class="modal-content">
+    <span class="close" data-modal="modal2">&times;</span>
+    <h2>Festival en Bogotá</h2>
+    <p><strong>Fecha:</strong> 10 de Diciembre, 2025</p>
+    <p><strong>Lugar:</strong> Parque Simón Bolívar</p>
+    <p><strong>Descripción:</strong> Un festival lleno de cultura, con presentaciones en vivo, feria gastronómica con sabores típicos colombianos y muestras de arte urbano. Escenarios alternos con DJs, grupos emergentes y un cierre espectacular con Mariana Gómez. Ideal para disfrutar en familia o con amigos.</p>
+
+    <!-- Galería -->
+    <div class="modal-gallery">
+      <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836" alt="Comida festival">
+      <img src="https://images.unsplash.com/photo-1464375117522-1311dd7f0c9a" alt="Arte urbano">
+      <img src="https://images.unsplash.com/photo-1521334884684-d80222895322" alt="Escenario festival">
+    </div>
+
+    <p><strong>Entradas:</strong> Entrada libre hasta completar aforo.</p>
+  </div>
+</div>
+
+<!-- Modal Evento 3 -->
+<div id="modal3" class="modal">
+  <div class="modal-content">
+    <span class="close" data-modal="modal3">&times;</span>
+    <h2>Tour en México</h2>
+    <p><strong>Fecha:</strong> 20 de Enero, 2026</p>
+    <p><strong>Lugar:</strong> Auditorio Nacional - Ciudad de México</p>
+    <p><strong>Descripción:</strong> La gira internacional de Mariana Gómez llega a México con un concierto único. Será un recorrido por sus mejores temas y un adelanto de lo que vendrá en su carrera. El show contará con bailarines, coreografías innovadoras y producción audiovisual de primer nivel.</p>
+
+    <!-- Galería -->
+    <div class="modal-gallery">
+      <img src="https://images.unsplash.com/photo-1497032628192-86f99bcd76bc" alt="CDMX">
+      <img src="https://images.unsplash.com/photo-1503428593586-e225b39bddfe" alt="Auditorio Nacional">
+      <img src="https://images.unsplash.com/photo-1489515217757-5fd1be406fef" alt="Show en vivo">
+    </div>
+
+    <p><strong>Entradas:</strong> Disponibles en <a href="https://ticketmaster.com.mx" target="_blank">Ticketmaster México</a></p>
+  </div>
+</div>
+
+
+  <!-- Sección Galería -->
+  <section class="galeria" id="galeria">
+    <h2>Galería</h2>
+    <div class="galeria-grid">
+      <img src="https://images.unsplash.com/photo-1504805572947-34fad45aed93" alt="Imagen 1">
+      <img src="https://images.unsplash.com/photo-1507874457470-272b3c8d8ee2" alt="Imagen 2">
+      <img src="https://images.unsplash.com/photo-1489515217757-5fd1be406fef" alt="Imagen 3">
+      <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e" alt="Imagen 4">
+      <img src="https://images.unsplash.com/photo-1518972559570-7cc1309f3229" alt="Imagen 5">
+      <img src="https://images.unsplash.com/photo-1525182008055-f88b95ff7980" alt="Imagen 6">
+    </div>
+  </section>
+
+ <!-- Footer -->
+  <footer id="footer">
+    <div class="footer-container">
+      <div>
+        <h3>Del Norte pa'l Mundo</h3>
+        <p>Representamos artistas con visión global.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Enlaces rápidos</h4>
+        <ul>
+          <li><a href="index.html#manager">Manager</a></li>
+          <li><a href="representados.html">Representados</a></li>
+          <li><a href="index.html#eventos">Eventos</a></li>
+          <li><a href="index.html#galeria">Galería</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <p>Email: contacto@delnortepalmundo.com</p>
+        <p>Tel: +57 310 555 1234</p>
+        <p>Medellín, Colombia</p>
+      </div>
+      <div>
+        <h4>Síguenos</h4>
+        <p>Instagram | Facebook | YouTube</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Del Norte pa'l Mundo. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script>
+  const botones = document.querySelectorAll(".btn-detalles");
+  const modales = document.querySelectorAll(".modal");
+  const cierres = document.querySelectorAll(".close");
+
+  botones.forEach(btn => {
+    btn.addEventListener("click", () => {
+      const modalId = btn.getAttribute("data-modal");
+      document.getElementById(modalId).style.display = "flex";
+    });
+  });
+
+  cierres.forEach(cerrar => {
+    cerrar.addEventListener("click", () => {
+      const modalId = cerrar.getAttribute("data-modal");
+      document.getElementById(modalId).style.display = "none";
+    });
+  });
+
+  window.addEventListener("click", (e) => {
+    modales.forEach(modal => {
+      if (e.target === modal) {
+        modal.style.display = "none";
+      }
+    });
+  });
+</script>
+
+
+</body>
+</html>

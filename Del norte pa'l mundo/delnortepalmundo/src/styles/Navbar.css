@@ -1,0 +1,40 @@
+.navbar {
+  background-color: #000; /* Negro */
+  color: #fff; /* Blanco */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 3rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo img {
+  height: 75px; /* Ajusta el tamaño del logo */
+  width: auto;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li a {
+  color: #fff; /* Blanco */
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+  padding-bottom: 4px;
+}
+
+nav ul li a:hover {
+  color: #ccc; /* Gris al pasar el mouse */
+}
+
+nav ul li .active {
+  border-bottom: 2px solid #fff; /* Subrayado blanco */
+}

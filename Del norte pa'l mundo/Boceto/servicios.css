@@ -1,0 +1,241 @@
+/* =========================
+   ESTILOS BASE
+========================= */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: #f8f9fa;
+  color: #222;
+}
+
+/* =========================
+   HEADER
+========================= */
+header {
+  background: #000;
+  color: #fff;
+  padding: 20px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+header .logo {
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+nav ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+nav a {
+  text-decoration: none;
+  color: #fff;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #f4c542;
+}
+
+/* =========================
+   HERO
+========================= */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url('https://img.freepik.com/free-photo/concert-crowd-with-hands-air_23-2148370703.jpg') center/cover;
+  color: #fff;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* =========================
+   SERVICIOS
+========================= */
+.servicios {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+  padding: 80px 10%;
+  background: #fff;
+}
+
+.servicio {
+  background: #f9f9f9;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+}
+
+.servicio:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+.servicio img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.servicio h2 {
+  font-size: 1.5rem;
+  margin: 20px 0 10px;
+  color: #111;
+}
+
+.servicio p {
+  padding: 0 20px 30px;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #555;
+}
+
+/* =========================
+   SOBRE LUIS
+========================= */
+.sobre-luis {
+  padding: 80px 10%;
+  background: #fff;
+}
+
+.sobre-luis h2 {
+  font-size: 2.2rem;
+  margin-bottom: 40px;
+  text-align: center;
+  color: #111;
+}
+
+.sobre-luis-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.sobre-luis img {
+  width: 350px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.sobre-luis-info {
+  flex: 1;
+  max-width: 600px;
+}
+
+.sobre-luis-info h3 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  color: #000;
+}
+
+.sobre-luis-info p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #444;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .sobre-luis-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .sobre-luis img {
+    width: 250px;
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .sobre-luis-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .sobre-luis-container img {
+    width: 250px;
+  }
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+  background: #000;
+  color: #fff;
+  padding: 50px 10% 20px;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: space-between;
+}
+
+.footer-container h3,
+.footer-container h4 {
+  margin-bottom: 15px;
+  color: #f4c542;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: #f4c542;
+}
+
+.footer-bottom {
+  margin-top: 40px;
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  padding-top: 20px;
+  font-size: 0.9rem;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+}
